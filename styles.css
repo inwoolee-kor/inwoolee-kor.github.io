@@ -14,3 +14,19 @@
 .home-details{border-top:1px solid #e2e1e8}.details-inner{max-width:1200px;margin:auto;padding:48px 6% 72px;display:grid;grid-template-columns:1fr 1fr;gap:60px}.detail-block h2{font:400 30px Georgia,serif;margin:0 0 18px}.detail-block p{color:#62616e;margin:6px 0}.detail-block .detail-strong{color:#292a38;font-weight:700}.detail-block .education-note{margin-top:18px}.detail-block a{color:#5d587c;text-underline-offset:4px}.research-list{margin-top:55px;border-top:1px solid #696a7c}.research-item{display:grid;grid-template-columns:220px minmax(0,1fr);gap:45px;padding:38px 0;border-bottom:1px solid #696a7c}.research-topic{font-size:15px;font-weight:700;letter-spacing:.04em;color:#d3c8e4}.research-item h2{font:400 clamp(25px,2.8vw,35px)/1.2 "Times New Roman",Times,serif;margin:0 0 18px}.research-item p{color:#d7d6e0;max-width:700px;margin:0 0 16px}.research-item a{color:#ddd1f0;text-underline-offset:4px}@media(max-width:720px){.details-inner{grid-template-columns:1fr;gap:36px}.research-item{grid-template-columns:1fr;gap:12px}.navlinks{gap:10px 16px}}
 
 .degree + .degree{margin-top:30px}.degree p + p{margin-top:6px}.detail-block a{overflow-wrap:anywhere}
+
+/* Align the home details with the introduction column. */
+.details-inner{padding-left:calc(6% + 350px);grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px}
+.degree{border-left:2px solid #d8d3e2;padding-left:18px}
+.degree + .degree{margin-top:32px}
+.degree p{line-height:1.6}
+.detail-block h2{margin-bottom:22px}
+.research-item{padding:55px 0}
+.research-item + .research-item{margin-top:28px}
+.research-item p + p{margin-top:20px}
+@media(max-width:1000px){.details-inner{grid-template-columns:1fr;gap:42px}}
+@media(max-width:720px){.details-inner{padding-left:6%;padding-right:6%}.research-item{padding:36px 0}.research-item + .research-item{margin-top:20px}}
+
+/* Keep every navigation link visible at intermediate screen widths. */
+nav{flex-wrap:wrap}.navlinks{flex-wrap:wrap;min-width:0;gap:12px 20px}
+@media(max-width:720px){.navlinks{width:100%}}
