@@ -8,3 +8,5 @@
 .publication .authors strong{text-decoration:underline;text-underline-offset:3px}.publication .contribution{font-size:14px;color:#d7d6e0;margin-top:2px}
 
 .publication h3{font-family:"Times New Roman",Times,serif;font-variant-numeric:lining-nums}.publication h3 sub{font-size:.7em;line-height:0;vertical-align:baseline;position:relative;bottom:-.12em}
+
+.awards-list{margin-top:55px;border-top:1px solid #696a7c}.award{display:grid;grid-template-columns:220px minmax(0,1fr);gap:45px;padding:32px 0;border-bottom:1px solid #696a7c}.award-date{font-size:15px;font-weight:700;color:#d3c8e4;letter-spacing:.04em}.award h2{font:400 clamp(23px,2.5vw,32px)/1.25 "Times New Roman",Times,serif;letter-spacing:-.015em;margin:0 0 10px}.award-issuer{color:#eeeaf4;font-weight:700;margin:0 0 12px}.award-description{color:#d7d6e0;max-width:700px;margin:0}@media(max-width:720px){nav{flex-wrap:wrap}.navlinks{flex-wrap:wrap;gap:12px 20px}.award{grid-template-columns:1fr;gap:10px;padding:26px 0}}
